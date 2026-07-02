@@ -1,0 +1,1179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Student Visa (Subclass 500) — Western Australia Guide</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --wa-blue: #003087;
+      --wa-gold: #F5A623;
+      --wa-sky: #0EA5E9;
+      --wa-sand: #FEF3C7;
+    }
+    * { font-family: 'Inter', sans-serif; }
+    html { scroll-behavior: smooth; }
+
+    /* Gradient hero */
+    .hero-gradient {
+      background: linear-gradient(135deg, #003087 0%, #0EA5E9 60%, #38BDF8 100%);
+    }
+
+    /* Sticky nav */
+    .sticky-nav {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      backdrop-filter: blur(12px);
+      background: rgba(0, 48, 135, 0.92);
+    }
+
+    /* Card hover */
+    .card-hover {
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+    .card-hover:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 20px 40px rgba(0,0,0,0.12);
+    }
+
+    /* Timeline */
+    .timeline-item::before {
+      content: '';
+      position: absolute;
+      left: -1.5rem;
+      top: 0.4rem;
+      width: 0.75rem;
+      height: 0.75rem;
+      border-radius: 50%;
+      background: #F5A623;
+      border: 2px solid #003087;
+    }
+
+    /* Checklist */
+    .check-item::before {
+      content: '✓';
+      color: #10B981;
+      font-weight: 700;
+      margin-right: 0.5rem;
+    }
+
+    /* Section divider */
+    .section-divider {
+      height: 4px;
+      background: linear-gradient(90deg, #003087, #F5A623, #0EA5E9);
+      border-radius: 2px;
+    }
+
+    /* Stat card */
+    .stat-card {
+      background: linear-gradient(135deg, #003087, #0369A1);
+      color: white;
+    }
+
+    /* Scrollbar */
+    ::-webkit-scrollbar { width: 6px; }
+    ::-webkit-scrollbar-track { background: #f1f5f9; }
+    ::-webkit-scrollbar-thumb { background: #003087; border-radius: 3px; }
+
+    /* Accordion */
+    .accordion-content { max-height: 0; overflow: hidden; transition: max-height 0.3s ease; }
+    .accordion-content.open { max-height: 500px; }
+    .accordion-icon { transition: transform 0.3s ease; }
+    .accordion-icon.open { transform: rotate(180deg); }
+
+    /* Tab */
+    .tab-btn.active { background: #003087; color: white; }
+    .tab-content { display: none; }
+    .tab-content.active { display: block; }
+
+    /* Badge */
+    .badge-new { background: #F5A623; color: #003087; font-size: 0.65rem; font-weight: 700; padding: 2px 6px; border-radius: 9999px; vertical-align: middle; }
+    .badge-update { background: #10B981; color: white; font-size: 0.65rem; font-weight: 700; padding: 2px 6px; border-radius: 9999px; vertical-align: middle; }
+
+    /* Print */
+    @media print {
+      .sticky-nav, .no-print { display: none !important; }
+      body { font-size: 12px; }
+    }
+  </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+  <!-- ===== STICKY NAVIGATION ===== -->
+  <nav class="sticky-nav text-white shadow-lg">
+    <div class="max-w-7xl mx-auto px-4 py-3 flex items-center justify-between">
+      <div class="flex items-center gap-2">
+        <span class="text-2xl">🎓</span>
+        <span class="font-bold text-lg tracking-tight">Visa 500 WA Guide</span>
+      </div>
+      <div class="hidden md:flex items-center gap-1 text-sm">
+        <a href="#overview" class="px-3 py-1.5 rounded-lg hover:bg-white/20 transition">Overview</a>
+        <a href="#eligibility" class="px-3 py-1.5 rounded-lg hover:bg-white/20 transition">Eligibility</a>
+        <a href="#conditions" class="px-3 py-1.5 rounded-lg hover:bg-white/20 transition">Conditions</a>
+        <a href="#costs" class="px-3 py-1.5 rounded-lg hover:bg-white/20 transition">Costs</a>
+        <a href="#wa-spotlight" class="px-3 py-1.5 rounded-lg hover:bg-white/20 transition">WA Spotlight</a>
+        <a href="#statistics" class="px-3 py-1.5 rounded-lg hover:bg-white/20 transition">Statistics</a>
+        <a href="#changes" class="px-3 py-1.5 rounded-lg hover:bg-white/20 transition">Policy Changes</a>
+        <a href="#resources" class="px-3 py-1.5 rounded-lg hover:bg-white/20 transition">Resources</a>
+      </div>
+      <button onclick="window.print()" class="hidden md:flex items-center gap-1 text-xs bg-yellow-400 text-blue-900 font-semibold px-3 py-1.5 rounded-lg hover:bg-yellow-300 transition no-print">
+        🖨 Save / Print
+      </button>
+    </div>
+  </nav>
+
+  <!-- ===== HERO ===== -->
+  <header class="hero-gradient text-white py-20 px-4">
+    <div class="max-w-5xl mx-auto text-center">
+      <div class="inline-flex items-center gap-2 bg-white/15 backdrop-blur px-4 py-1.5 rounded-full text-sm font-medium mb-6">
+        <span class="w-2 h-2 bg-yellow-400 rounded-full animate-pulse"></span>
+        Updated July 2025 · Official Sources
+      </div>
+      <h1 class="text-4xl md:text-6xl font-extrabold leading-tight mb-4">
+        Student Visa<br/>
+        <span class="text-yellow-300">Subclass 500</span>
+      </h1>
+      <p class="text-xl md:text-2xl text-blue-100 font-light mb-8">
+        Your complete guide to studying in <span class="font-semibold text-white">Western Australia</span>
+      </p>
+
+      <!-- Quick Stats Bar -->
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-4 mt-10 max-w-4xl mx-auto">
+        <div class="bg-white/15 backdrop-blur rounded-2xl p-4 text-center card-hover">
+          <div class="text-3xl font-extrabold text-yellow-300">AUD $2,000</div>
+          <div class="text-sm text-blue-100 mt-1">Visa Fee (from Jul 2025)</div>
+        </div>
+        <div class="bg-white/15 backdrop-blur rounded-2xl p-4 text-center card-hover">
+          <div class="text-3xl font-extrabold text-yellow-300">48 hrs</div>
+          <div class="text-sm text-blue-100 mt-1">Max Work / Fortnight</div>
+        </div>
+        <div class="bg-white/15 backdrop-blur rounded-2xl p-4 text-center card-hover">
+          <div class="text-3xl font-extrabold text-yellow-300">5 Years</div>
+          <div class="text-sm text-blue-100 mt-1">Maximum Stay</div>
+        </div>
+        <div class="bg-white/15 backdrop-blur rounded-2xl p-4 text-center card-hover">
+          <div class="text-3xl font-extrabold text-yellow-300">622K+</div>
+          <div class="text-sm text-blue-100 mt-1">Int'l Students in AU (2026)</div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===== MAIN CONTENT ===== -->
+  <main class="max-w-7xl mx-auto px-4 py-12 space-y-20">
+
+    <!-- ===== SECTION: OVERVIEW ===== -->
+    <section id="overview">
+      <div class="section-divider mb-6"></div>
+      <h2 class="text-3xl font-bold text-blue-900 mb-2">What is the Student Visa (Subclass 500)?</h2>
+      <p class="text-gray-500 mb-8 text-lg">Australia's primary visa for international students — everything you need to know at a glance.</p>
+
+      <div class="grid md:grid-cols-2 gap-8 items-start">
+        <div class="prose max-w-none">
+          <p class="text-gray-700 leading-relaxed mb-4">
+            The <strong>Student Visa (Subclass 500)</strong> is the primary visa for international students wishing to undertake full-time study at a registered Australian education provider (CRICOS-registered). It allows holders to live, work, and travel in and out of Australia for the duration of their enrolled course — up to a maximum of five years.
+          </p>
+          <p class="text-gray-700 leading-relaxed mb-4">
+            To apply, students must first receive a <strong>Confirmation of Enrolment (CoE)</strong> from their chosen institution. Applications are lodged online through the Department of Home Affairs' <strong>ImmiAccount</strong> portal. No migration agent is required, though professional advice can be helpful for complex cases.
+          </p>
+          <p class="text-gray-700 leading-relaxed">
+            <strong>Western Australia</strong> is home to several world-ranked universities and TAFE colleges, offering courses across engineering, health, business, IT, and the arts. Perth — WA's capital — is consistently ranked as one of Australia's most liveable and affordable cities for international students.
+          </p>
+        </div>
+
+        <!-- Study Types Card -->
+        <div class="bg-white rounded-2xl shadow-md p-6 border border-gray-100">
+          <h3 class="font-bold text-blue-900 text-lg mb-4">📚 Eligible Study Types</h3>
+          <ul class="space-y-2 text-sm text-gray-700">
+            <li class="flex items-start gap-2"><span class="text-green-500 font-bold mt-0.5">✓</span> Higher Education (Bachelor, Master, PhD)</li>
+            <li class="flex items-start gap-2"><span class="text-green-500 font-bold mt-0.5">✓</span> Vocational Education &amp; Training (VET / TAFE)</li>
+            <li class="flex items-start gap-2"><span class="text-green-500 font-bold mt-0.5">✓</span> Pathway &amp; Foundation Courses</li>
+            <li class="flex items-start gap-2"><span class="text-green-500 font-bold mt-0.5">✓</span> English Language (ELICOS)</li>
+            <li class="flex items-start gap-2"><span class="text-green-500 font-bold mt-0.5">✓</span> Primary &amp; Secondary School</li>
+            <li class="flex items-start gap-2"><span class="text-green-500 font-bold mt-0.5">✓</span> Postgraduate Research</li>
+            <li class="flex items-start gap-2"><span class="text-green-500 font-bold mt-0.5">✓</span> Non-Award / Study Abroad / Exchange</li>
+            <li class="flex items-start gap-2"><span class="text-green-500 font-bold mt-0.5">✓</span> DFAT / Defence-sponsored programs</li>
+          </ul>
+          <div class="mt-4 p-3 bg-blue-50 rounded-xl text-xs text-blue-800">
+            <strong>Note:</strong> All providers must be registered on the Commonwealth Register of Institutions and Courses for Overseas Students (CRICOS).
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== SECTION: ELIGIBILITY ===== -->
+    <section id="eligibility">
+      <div class="section-divider mb-6"></div>
+      <h2 class="text-3xl font-bold text-blue-900 mb-2">Eligibility &amp; Application Requirements</h2>
+      <p class="text-gray-500 mb-8 text-lg">Five core criteria you must satisfy to be granted a Student Visa (Subclass 500).</p>
+
+      <!-- Accordion -->
+      <div class="space-y-3">
+
+        <!-- 1. Enrolment -->
+        <div class="bg-white rounded-2xl shadow-sm border border-gray-100 overflow-hidden">
+          <button onclick="toggleAccordion(this)" class="w-full flex items-center justify-between p-5 text-left hover:bg-gray-50 transition">
+            <div class="flex items-center gap-3">
+              <span class="w-9 h-9 bg-blue-100 text-blue-800 rounded-xl flex items-center justify-center font-bold text-sm">1</span>
+              <span class="font-semibold text-gray-800">Confirmation of Enrolment (CoE)</span>
+            </div>
+            <svg class="accordion-icon w-5 h-5 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+          </button>
+          <div class="accordion-content">
+            <div class="px-5 pb-5 text-gray-600 text-sm leading-relaxed">
+              You must be enrolled in a CRICOS-registered course and hold a valid Confirmation of Enrolment (CoE) from your education provider. The CoE must be included in your visa application — applications without a CoE are considered invalid. For packaged courses (multiple CoEs), the final course is your principal course, and course gaps must be less than two calendar months (or up to four months if spanning the end/start of the Australian academic year).
+            </div>
+          </div>
+        </div>
+
+        <!-- 2. Genuine Student -->
+        <div class="bg-white rounded-2xl shadow-sm border border-gray-100 overflow-hidden">
+          <button onclick="toggleAccordion(this)" class="w-full flex items-center justify-between p-5 text-left hover:bg-gray-50 transition">
+            <div class="flex items-center gap-3">
+              <span class="w-9 h-9 bg-yellow-100 text-yellow-800 rounded-xl flex items-center justify-center font-bold text-sm">2</span>
+              <span class="font-semibold text-gray-800">Genuine Student (GS) Requirement <span class="badge-new ml-2">NEW 2024</span></span>
+            </div>
+            <svg class="accordion-icon w-5 h-5 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+          </button>
+          <div class="accordion-content">
+            <div class="px-5 pb-5 text-gray-600 text-sm leading-relaxed">
+              <p class="mb-3">As of <strong>23 March 2024</strong>, the Genuine Temporary Entrant (GTE) statement was replaced by the <strong>Genuine Student (GS) requirement</strong>. Instead of a 300-word statement, applicants now answer targeted questions (max 150 words each) covering:</p>
+              <ul class="space-y-1 list-disc list-inside">
+                <li>Your current circumstances (family, community, employment, financial status)</li>
+                <li>Why you chose your specific course and Australia as your destination</li>
+                <li>How the course will benefit you</li>
+                <li>Your study history in Australia (if any)</li>
+                <li>Why you are applying for a Student visa (if you hold another visa type)</li>
+              </ul>
+              <p class="mt-3">Applicants must also sign a declaration confirming they understand their visa conditions and the limited pathways to permanent residency post-study.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- 3. Financial Capacity -->
+        <div class="bg-white rounded-2xl shadow-sm border border-gray-100 overflow-hidden">
+          <button onclick="toggleAccordion(this)" class="w-full flex items-center justify-between p-5 text-left hover:bg-gray-50 transition">
+            <div class="flex items-center gap-3">
+              <span class="w-9 h-9 bg-green-100 text-green-800 rounded-xl flex items-center justify-center font-bold text-sm">3</span>
+              <span class="font-semibold text-gray-800">Financial Capacity</span>
+            </div>
+            <svg class="accordion-icon w-5 h-5 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+          </button>
+          <div class="accordion-content">
+            <div class="px-5 pb-5 text-gray-600 text-sm leading-relaxed">
+              <p class="mb-3">You must demonstrate financial capacity to cover tuition fees, living expenses, and travel. The minimum required amount is <strong>AUD $29,710</strong> (living expenses for one year, excluding tuition). Acceptable evidence includes:</p>
+              <ul class="space-y-1 list-disc list-inside">
+                <li>Bank statements (typically 3–6 months, showing genuine savings)</li>
+                <li>Education loans from recognised financial institutions</li>
+                <li>Scholarship or sponsorship letters</li>
+                <li>Evidence of employment income (self or family)</li>
+              </ul>
+              <div class="mt-3 p-3 bg-amber-50 rounded-xl text-xs text-amber-800">
+                <strong>Tip:</strong> The DHA may request financial evidence even if not required at lodgement. Always have documents ready.
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 4. English Language -->
+        <div class="bg-white rounded-2xl shadow-sm border border-gray-100 overflow-hidden">
+          <button onclick="toggleAccordion(this)" class="w-full flex items-center justify-between p-5 text-left hover:bg-gray-50 transition">
+            <div class="flex items-center gap-3">
+              <span class="w-9 h-9 bg-purple-100 text-purple-800 rounded-xl flex items-center justify-center font-bold text-sm">4</span>
+              <span class="font-semibold text-gray-800">English Language Proficiency <span class="badge-update ml-2">UPDATED 2024</span></span>
+            </div>
+            <svg class="accordion-icon w-5 h-5 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+          </button>
+          <div class="accordion-content">
+            <div class="px-5 pb-5 text-gray-600 text-sm leading-relaxed">
+              <p class="mb-3">English requirements were raised in early 2024. Current minimum IELTS scores (or equivalent PTE/TOEFL/Cambridge):</p>
+              <div class="overflow-x-auto">
+                <table class="w-full text-xs border-collapse">
+                  <thead><tr class="bg-blue-50"><th class="p-2 text-left border border-gray-200">Pathway</th><th class="p-2 text-center border border-gray-200">Min. IELTS</th></tr></thead>
+                  <tbody>
+                    <tr><td class="p-2 border border-gray-200">Standard Student Visa (most courses)</td><td class="p-2 text-center border border-gray-200 font-bold text-blue-800">6.0</td></tr>
+                    <tr class="bg-gray-50"><td class="p-2 border border-gray-200">With 10+ week ELICOS / Foundation / Pathway</td><td class="p-2 text-center border border-gray-200 font-bold text-blue-800">5.5</td></tr>
+                    <tr><td class="p-2 border border-gray-200">With 20+ week ELICOS before principal course</td><td class="p-2 text-center border border-gray-200 font-bold text-blue-800">5.0</td></tr>
+                    <tr class="bg-gray-50"><td class="p-2 border border-gray-200">Temporary Graduate Visa (post-study)</td><td class="p-2 text-center border border-gray-200 font-bold text-blue-800">6.5</td></tr>
+                  </tbody>
+                </table>
+              </div>
+              <p class="mt-3">Accepted tests: IELTS Academic, PTE Academic, TOEFL iBT, Cambridge C1 Advanced, OET.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- 5. Health & Character -->
+        <div class="bg-white rounded-2xl shadow-sm border border-gray-100 overflow-hidden">
+          <button onclick="toggleAccordion(this)" class="w-full flex items-center justify-between p-5 text-left hover:bg-gray-50 transition">
+            <div class="flex items-center gap-3">
+              <span class="w-9 h-9 bg-red-100 text-red-800 rounded-xl flex items-center justify-center font-bold text-sm">5</span>
+              <span class="font-semibold text-gray-800">Health &amp; Character Requirements</span>
+            </div>
+            <svg class="accordion-icon w-5 h-5 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+          </button>
+          <div class="accordion-content">
+            <div class="px-5 pb-5 text-gray-600 text-sm leading-relaxed">
+              <p class="mb-2"><strong>Health:</strong> You may need to undergo a medical examination through a panel physician approved by the DHA. Use the <em>My Health Declaration</em> service to determine if an exam is required. You must also hold <strong>Overseas Student Health Cover (OSHC)</strong> for the entire duration of your visa.</p>
+              <p><strong>Character:</strong> You must meet character requirements and answer questions about your past conduct. A police clearance certificate may be required depending on your country of origin or travel history.</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Application Steps -->
+      <div class="mt-10 bg-gradient-to-br from-blue-50 to-sky-50 rounded-2xl p-6 border border-blue-100">
+        <h3 class="font-bold text-blue-900 text-lg mb-5">📋 Application Process — Step by Step</h3>
+        <div class="grid md:grid-cols-5 gap-3">
+          <div class="text-center">
+            <div class="w-12 h-12 bg-blue-900 text-white rounded-full flex items-center justify-center text-lg font-bold mx-auto mb-2">1</div>
+            <div class="text-xs font-semibold text-blue-900">Apply to Institution</div>
+            <div class="text-xs text-gray-500 mt-1">Receive Letter of Offer</div>
+          </div>
+          <div class="text-center">
+            <div class="w-12 h-12 bg-blue-700 text-white rounded-full flex items-center justify-center text-lg font-bold mx-auto mb-2">2</div>
+            <div class="text-xs font-semibold text-blue-900">Accept &amp; Get CoE</div>
+            <div class="text-xs text-gray-500 mt-1">Pay deposit, receive CoE</div>
+          </div>
+          <div class="text-center">
+            <div class="w-12 h-12 bg-sky-600 text-white rounded-full flex items-center justify-center text-lg font-bold mx-auto mb-2">3</div>
+            <div class="text-xs font-semibold text-blue-900">Gather Documents</div>
+            <div class="text-xs text-gray-500 mt-1">English, finance, OSHC, health</div>
+          </div>
+          <div class="text-center">
+            <div class="w-12 h-12 bg-sky-500 text-white rounded-full flex items-center justify-center text-lg font-bold mx-auto mb-2">4</div>
+            <div class="text-xs font-semibold text-blue-900">Lodge via ImmiAccount</div>
+            <div class="text-xs text-gray-500 mt-1">Pay AUD $2,000 fee</div>
+          </div>
+          <div class="text-center">
+            <div class="w-12 h-12 bg-yellow-400 text-blue-900 rounded-full flex items-center justify-center text-lg font-bold mx-auto mb-2">5</div>
+            <div class="text-xs font-semibold text-blue-900">Await Decision</div>
+            <div class="text-xs text-gray-500 mt-1">Avg. 41–61 days</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== SECTION: CONDITIONS ===== -->
+    <section id="conditions">
+      <div class="section-divider mb-6"></div>
+      <h2 class="text-3xl font-bold text-blue-900 mb-2">Visa Conditions</h2>
+      <p class="text-gray-500 mb-8 text-lg">What you must do — and what you can do — once your visa is granted.</p>
+
+      <div class="grid md:grid-cols-3 gap-6">
+
+        <!-- Work Rights -->
+        <div class="bg-white rounded-2xl shadow-md p-6 border-t-4 border-yellow-400 card-hover">
+          <div class="text-4xl mb-3">💼</div>
+          <h3 class="font-bold text-blue-900 text-lg mb-3">Work Rights</h3>
+          <ul class="space-y-2 text-sm text-gray-600">
+            <li class="flex items-start gap-2"><span class="text-green-500 font-bold mt-0.5">✓</span> Up to <strong>48 hours per fortnight</strong> while course is in session</li>
+            <li class="flex items-start gap-2"><span class="text-green-500 font-bold mt-0.5">✓</span> <strong>Unlimited hours</strong> during scheduled course breaks</li>
+            <li class="flex items-start gap-2"><span class="text-green-500 font-bold mt-0.5">✓</span> <strong>Unlimited hours</strong> for Masters by Research or Doctoral students (after course starts)</li>
+            <li class="flex items-start gap-2"><span class="text-yellow-500 font-bold mt-0.5">!</span> Dependants: also 48 hrs/fortnight (condition 8104)</li>
+          </ul>
+          <div class="mt-4 p-3 bg-amber-50 rounded-xl text-xs text-amber-800">
+            <strong>Proposed change:</strong> Work limit may increase to 60 hrs/fortnight from 1 July 2026 (not yet confirmed).
+          </div>
+        </div>
+
+        <!-- Study Obligations -->
+        <div class="bg-white rounded-2xl shadow-md p-6 border-t-4 border-blue-600 card-hover">
+          <div class="text-4xl mb-3">📖</div>
+          <h3 class="font-bold text-blue-900 text-lg mb-3">Study Obligations</h3>
+          <ul class="space-y-2 text-sm text-gray-600">
+            <li class="flex items-start gap-2"><span class="text-green-500 font-bold mt-0.5">✓</span> Remain enrolled in your course</li>
+            <li class="flex items-start gap-2"><span class="text-green-500 font-bold mt-0.5">✓</span> Maintain satisfactory attendance and course progression</li>
+            <li class="flex items-start gap-2"><span class="text-green-500 font-bold mt-0.5">✓</span> Notify your provider of your residential address within <strong>7 days</strong> of arriving</li>
+            <li class="flex items-start gap-2"><span class="text-green-500 font-bold mt-0.5">✓</span> Inform provider if illness or other issues affect attendance</li>
+            <li class="flex items-start gap-2"><span class="text-red-500 font-bold mt-0.5">✗</span> Do not overstay your visa period</li>
+          </ul>
+        </div>
+
+        <!-- Health & Travel -->
+        <div class="bg-white rounded-2xl shadow-md p-6 border-t-4 border-green-500 card-hover">
+          <div class="text-4xl mb-3">🏥</div>
+          <h3 class="font-bold text-blue-900 text-lg mb-3">Health &amp; Travel</h3>
+          <ul class="space-y-2 text-sm text-gray-600">
+            <li class="flex items-start gap-2"><span class="text-green-500 font-bold mt-0.5">✓</span> Maintain <strong>OSHC</strong> for the entire duration of your visa</li>
+            <li class="flex items-start gap-2"><span class="text-green-500 font-bold mt-0.5">✓</span> Travel in and out of Australia freely</li>
+            <li class="flex items-start gap-2"><span class="text-green-500 font-bold mt-0.5">✓</span> Include family members (partner, children) in your application</li>
+            <li class="flex items-start gap-2"><span class="text-green-500 font-bold mt-0.5">✓</span> Check visa conditions anytime via <strong>VEVO</strong></li>
+          </ul>
+          <div class="mt-4 p-3 bg-green-50 rounded-xl text-xs text-green-800">
+            International students are protected by Australia's workplace laws, including minimum wage and fair work conditions.
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ===== SECTION: COSTS ===== -->
+    <section id="costs">
+      <div class="section-divider mb-6"></div>
+      <h2 class="text-3xl font-bold text-blue-900 mb-2">Costs &amp; Fees</h2>
+      <p class="text-gray-500 mb-8 text-lg">A complete breakdown of what you'll need to budget for your student visa and life in Perth.</p>
+
+      <div class="grid md:grid-cols-2 gap-8">
+
+        <!-- Cost Breakdown Chart -->
+        <div class="bg-white rounded-2xl shadow-md p-6 border border-gray-100">
+          <h3 class="font-bold text-blue-900 text-lg mb-4">Annual Cost Breakdown (Indicative, AUD)</h3>
+          <canvas id="costChart" height="260"></canvas>
+          <p class="text-xs text-gray-400 mt-3 text-center">* Tuition varies widely by course and institution. Living costs based on Perth averages.</p>
+        </div>
+
+        <!-- Fee History Chart -->
+        <div class="bg-white rounded-2xl shadow-md p-6 border border-gray-100">
+          <h3 class="font-bold text-blue-900 text-lg mb-4">Visa Application Fee History (AUD)</h3>
+          <canvas id="feeChart" height="260"></canvas>
+          <p class="text-xs text-gray-400 mt-3 text-center">* Fee history based on official DHA announcements.</p>
+        </div>
+
+      </div>
+
+      <!-- Cost Table -->
+      <div class="mt-8 bg-white rounded-2xl shadow-md p-6 border border-gray-100 overflow-x-auto">
+        <h3 class="font-bold text-blue-900 text-lg mb-4">Detailed Cost Reference Table</h3>
+        <table class="w-full text-sm">
+          <thead>
+            <tr class="bg-blue-900 text-white">
+              <th class="p-3 text-left rounded-tl-lg">Cost Item</th>
+              <th class="p-3 text-center">Amount (AUD)</th>
+              <th class="p-3 text-left rounded-tr-lg">Notes</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-gray-100">
+            <tr class="hover:bg-blue-50 transition">
+              <td class="p-3 font-medium">Visa Application Charge (main applicant)</td>
+              <td class="p-3 text-center font-bold text-blue-800">$2,000</td>
+              <td class="p-3 text-gray-500">From 1 July 2025. Non-refundable.</td>
+            </tr>
+            <tr class="hover:bg-blue-50 transition">
+              <td class="p-3 font-medium">Visa Application Charge (each additional applicant ≥18)</td>
+              <td class="p-3 text-center font-bold text-blue-800">$1,225</td>
+              <td class="p-3 text-gray-500">Per dependant aged 18+</td>
+            </tr>
+            <tr class="hover:bg-blue-50 transition">
+              <td class="p-3 font-medium">Visa Application Charge (each additional applicant &lt;18)</td>
+              <td class="p-3 text-center font-bold text-blue-800">$500</td>
+              <td class="p-3 text-gray-500">Per dependant aged under 18</td>
+            </tr>
+            <tr class="hover:bg-blue-50 transition">
+              <td class="p-3 font-medium">Financial Capacity (minimum required)</td>
+              <td class="p-3 text-center font-bold text-blue-800">$29,710 / yr</td>
+              <td class="p-3 text-gray-500">Living expenses only; excludes tuition</td>
+            </tr>
+            <tr class="hover:bg-blue-50 transition">
+              <td class="p-3 font-medium">OSHC (single, approx. 1 year)</td>
+              <td class="p-3 text-center font-bold text-blue-800">~$600–$800</td>
+              <td class="p-3 text-gray-500">Varies by provider and duration</td>
+            </tr>
+            <tr class="hover:bg-blue-50 transition">
+              <td class="p-3 font-medium">Perth Rent (shared, per week)</td>
+              <td class="p-3 text-center font-bold text-blue-800">~$225</td>
+              <td class="p-3 text-gray-500">City shared accommodation (StudyPerth)</td>
+            </tr>
+            <tr class="hover:bg-blue-50 transition">
+              <td class="p-3 font-medium">Total Living Expenses (per week)</td>
+              <td class="p-3 text-center font-bold text-blue-800">~$500</td>
+              <td class="p-3 text-gray-500">Murdoch Uni estimate; excludes tuition</td>
+            </tr>
+            <tr class="hover:bg-blue-50 transition">
+              <td class="p-3 font-medium">Tuition — VET / TAFE (per year)</td>
+              <td class="p-3 text-center font-bold text-blue-800">$8,000–$15,000</td>
+              <td class="p-3 text-gray-500">Indicative range</td>
+            </tr>
+            <tr class="hover:bg-blue-50 transition">
+              <td class="p-3 font-medium">Tuition — Undergraduate (per year)</td>
+              <td class="p-3 text-center font-bold text-blue-800">$20,000–$40,000</td>
+              <td class="p-3 text-gray-500">Varies by course and institution</td>
+            </tr>
+            <tr class="hover:bg-blue-50 transition">
+              <td class="p-3 font-medium">Tuition — Postgraduate (per year)</td>
+              <td class="p-3 text-center font-bold text-blue-800">$22,000–$45,000</td>
+              <td class="p-3 text-gray-500">Varies by course and institution</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- ===== SECTION: PROCESSING TIMES ===== -->
+    <section id="processing">
+      <div class="section-divider mb-6"></div>
+      <h2 class="text-3xl font-bold text-blue-900 mb-2">Processing Times</h2>
+      <p class="text-gray-500 mb-8 text-lg">How long does it take? Processing times vary and are updated regularly by the DHA.</p>
+
+      <div class="grid md:grid-cols-2 gap-8">
+        <div class="bg-white rounded-2xl shadow-md p-6 border border-gray-100">
+          <h3 class="font-bold text-blue-900 text-lg mb-4">Processing Time Estimates (2025–2026)</h3>
+          <canvas id="processingChart" height="240"></canvas>
+          <p class="text-xs text-gray-400 mt-3 text-center">* Based on DHA published data and community reports. Check DHA website for live estimates.</p>
+        </div>
+        <div class="bg-white rounded-2xl shadow-md p-6 border border-gray-100">
+          <h3 class="font-bold text-blue-900 text-lg mb-4">Factors Affecting Processing Time</h3>
+          <div class="space-y-3 text-sm">
+            <div class="flex items-start gap-3 p-3 bg-green-50 rounded-xl">
+              <span class="text-green-600 font-bold text-lg">↑</span>
+              <div><strong class="text-green-800">Speeds up processing:</strong> Complete application, all documents attached, no health exam required, high-risk country list not applicable, streamlined visa processing (SVP) institution.</div>
+            </div>
+            <div class="flex items-start gap-3 p-3 bg-red-50 rounded-xl">
+              <span class="text-red-600 font-bold text-lg">↓</span>
+              <div><strong class="text-red-800">Slows down processing:</strong> Missing documents, health examination required, police clearance needed, complex character issues, high application volume periods (Feb–April).</div>
+            </div>
+            <div class="flex items-start gap-3 p-3 bg-blue-50 rounded-xl">
+              <span class="text-blue-600 font-bold text-lg">ℹ</span>
+              <div><strong class="text-blue-800">Current estimate (mid-2026):</strong> 50% of applications processed within ~41 days; 90% within ~90 days. Average reported: ~61 days.</div>
+            </div>
+          </div>
+          <a href="https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-processing-times" target="_blank" class="mt-4 inline-flex items-center gap-2 text-sm text-blue-700 font-semibold hover:underline">
+            Check live processing times on DHA →
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== SECTION: WA SPOTLIGHT ===== -->
+    <section id="wa-spotlight">
+      <div class="section-divider mb-6"></div>
+      <h2 class="text-3xl font-bold text-blue-900 mb-2">Western Australia Spotlight</h2>
+      <p class="text-gray-500 mb-8 text-lg">Why choose Perth and Western Australia for your studies?</p>
+
+      <!-- WA Highlights -->
+      <div class="grid md:grid-cols-4 gap-4 mb-10">
+        <div class="stat-card rounded-2xl p-5 text-center card-hover">
+          <div class="text-3xl font-extrabold text-yellow-300">☀️ 70%</div>
+          <div class="text-sm text-blue-200 mt-1">Clear sky days per year</div>
+        </div>
+        <div class="stat-card rounded-2xl p-5 text-center card-hover">
+          <div class="text-3xl font-extrabold text-yellow-300">~$500</div>
+          <div class="text-sm text-blue-200 mt-1">Weekly living budget (AUD)</div>
+        </div>
+        <div class="stat-card rounded-2xl p-5 text-center card-hover">
+          <div class="text-3xl font-extrabold text-yellow-300">5+</div>
+          <div class="text-sm text-blue-200 mt-1">World-ranked universities</div>
+        </div>
+        <div class="stat-card rounded-2xl p-5 text-center card-hover">
+          <div class="text-3xl font-extrabold text-yellow-300">40%</div>
+          <div class="text-sm text-blue-200 mt-1">Public transport discount for students</div>
+        </div>
+      </div>
+
+      <div class="grid md:grid-cols-2 gap-8">
+
+        <!-- Institutions Chart -->
+        <div class="bg-white rounded-2xl shadow-md p-6 border border-gray-100">
+          <h3 class="font-bold text-blue-900 text-lg mb-4">Major WA Institutions — International Students (2024)</h3>
+          <canvas id="institutionsChart" height="260"></canvas>
+        </div>
+
+        <!-- Living Costs Comparison -->
+        <div class="bg-white rounded-2xl shadow-md p-6 border border-gray-100">
+          <h3 class="font-bold text-blue-900 text-lg mb-4">Perth Weekly Living Cost Breakdown (AUD)</h3>
+          <canvas id="livingCostsChart" height="260"></canvas>
+        </div>
+
+      </div>
+
+      <!-- WA Institutions Table -->
+      <div class="mt-8 bg-white rounded-2xl shadow-md p-6 border border-gray-100 overflow-x-auto">
+        <h3 class="font-bold text-blue-900 text-lg mb-4">Key WA Institutions for International Students</h3>
+        <table class="w-full text-sm">
+          <thead>
+            <tr class="bg-blue-900 text-white">
+              <th class="p-3 text-left rounded-tl-lg">Institution</th>
+              <th class="p-3 text-center">Type</th>
+              <th class="p-3 text-center">CRICOS Code</th>
+              <th class="p-3 text-center">Int'l Students (approx.)</th>
+              <th class="p-3 text-left rounded-tr-lg">Notable For</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-gray-100">
+            <tr class="hover:bg-blue-50 transition">
+              <td class="p-3 font-medium">University of Western Australia (UWA)</td>
+              <td class="p-3 text-center"><span class="bg-blue-100 text-blue-800 text-xs px-2 py-0.5 rounded-full">University</span></td>
+              <td class="p-3 text-center text-gray-500">00126G</td>
+              <td class="p-3 text-center font-bold text-blue-800">~8,500</td>
+              <td class="p-3 text-gray-600">QS Top 100 globally; research excellence</td>
+            </tr>
+            <tr class="hover:bg-blue-50 transition">
+              <td class="p-3 font-medium">Curtin University</td>
+              <td class="p-3 text-center"><span class="bg-blue-100 text-blue-800 text-xs px-2 py-0.5 rounded-full">University</span></td>
+              <td class="p-3 text-center text-gray-500">00301J</td>
+              <td class="p-3 text-center font-bold text-blue-800">~18,066</td>
+              <td class="p-3 text-gray-600">Largest in WA; engineering, business, health</td>
+            </tr>
+            <tr class="hover:bg-blue-50 transition">
+              <td class="p-3 font-medium">Murdoch University</td>
+              <td class="p-3 text-center"><span class="bg-blue-100 text-blue-800 text-xs px-2 py-0.5 rounded-full">University</span></td>
+              <td class="p-3 text-center text-gray-500">00125J</td>
+              <td class="p-3 text-center font-bold text-blue-800">~6,000</td>
+              <td class="p-3 text-gray-600">Veterinary science, law, IT</td>
+            </tr>
+            <tr class="hover:bg-blue-50 transition">
+              <td class="p-3 font-medium">Edith Cowan University (ECU)</td>
+              <td class="p-3 text-center"><span class="bg-blue-100 text-blue-800 text-xs px-2 py-0.5 rounded-full">University</span></td>
+              <td class="p-3 text-center text-gray-500">00279B</td>
+              <td class="p-3 text-center font-bold text-blue-800">~7,000</td>
+              <td class="p-3 text-gray-600">Nursing, education, creative arts</td>
+            </tr>
+            <tr class="hover:bg-blue-50 transition">
+              <td class="p-3 font-medium">TAFE International Western Australia (TIWA)</td>
+              <td class="p-3 text-center"><span class="bg-green-100 text-green-800 text-xs px-2 py-0.5 rounded-full">TAFE / VET</span></td>
+              <td class="p-3 text-center text-gray-500">Multiple</td>
+              <td class="p-3 text-center font-bold text-blue-800">Thousands</td>
+              <td class="p-3 text-gray-600">100+ vocational courses; regional bursaries</td>
+            </tr>
+            <tr class="hover:bg-blue-50 transition">
+              <td class="p-3 font-medium">WA Government Schools (Dept. of Education)</td>
+              <td class="p-3 text-center"><span class="bg-yellow-100 text-yellow-800 text-xs px-2 py-0.5 rounded-full">School</span></td>
+              <td class="p-3 text-center text-gray-500">01723A</td>
+              <td class="p-3 text-center font-bold text-blue-800">Varies</td>
+              <td class="p-3 text-gray-600">Primary &amp; secondary; min. 2 school terms</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- ===== SECTION: STATISTICS ===== -->
+    <section id="statistics">
+      <div class="section-divider mb-6"></div>
+      <h2 class="text-3xl font-bold text-blue-900 mb-2">Key Statistics</h2>
+      <p class="text-gray-500 mb-8 text-lg">International student trends in Australia and Western Australia.</p>
+
+      <div class="grid md:grid-cols-2 gap-8">
+
+        <!-- Curtin Intl Students Trend -->
+        <div class="bg-white rounded-2xl shadow-md p-6 border border-gray-100">
+          <h3 class="font-bold text-blue-900 text-lg mb-1">Curtin University: International Students Onshore (2020–2024)</h3>
+          <p class="text-xs text-gray-400 mb-4">Source: Curtin University BI Student Datamart (May 2025)</p>
+          <canvas id="curtinTrendChart" height="240"></canvas>
+        </div>
+
+        <!-- Top Nationalities at Curtin -->
+        <div class="bg-white rounded-2xl shadow-md p-6 border border-gray-100">
+          <h3 class="font-bold text-blue-900 text-lg mb-1">Top Nationalities at Curtin (Onshore, 2024)</h3>
+          <p class="text-xs text-gray-400 mb-4">Source: Curtin University BI Student Datamart (May 2025)</p>
+          <canvas id="nationalitiesChart" height="240"></canvas>
+        </div>
+
+      </div>
+
+      <!-- Australia-wide stats -->
+      <div class="mt-8 grid md:grid-cols-3 gap-6">
+        <div class="bg-white rounded-2xl shadow-md p-6 border border-gray-100 text-center card-hover">
+          <div class="text-5xl font-extrabold text-blue-900 mb-2">622,043</div>
+          <div class="text-gray-600 font-medium">International students in Australia</div>
+          <div class="text-xs text-gray-400 mt-1">Jan–Feb 2026 (Dept. of Education)</div>
+        </div>
+        <div class="bg-white rounded-2xl shadow-md p-6 border border-gray-100 text-center card-hover">
+          <div class="text-5xl font-extrabold text-yellow-500 mb-2">825,131</div>
+          <div class="text-gray-600 font-medium">Students commenced/continued in 2024</div>
+          <div class="text-xs text-gray-400 mt-1">IEAA sector overview</div>
+        </div>
+        <div class="bg-white rounded-2xl shadow-md p-6 border border-gray-100 text-center card-hover">
+          <div class="text-5xl font-extrabold text-green-600 mb-2">+70%</div>
+          <div class="text-gray-600 font-medium">WA university enrolment growth</div>
+          <div class="text-xs text-gray-400 mt-1">Past 6 years (The West Australian, Mar 2026)</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== SECTION: POLICY CHANGES ===== -->
+    <section id="changes">
+      <div class="section-divider mb-6"></div>
+      <h2 class="text-3xl font-bold text-blue-900 mb-2">Recent Policy Changes &amp; Updates</h2>
+      <p class="text-gray-500 mb-8 text-lg">Key changes to the Student Visa (Subclass 500) from 2023 to 2026.</p>
+
+      <div class="relative pl-8">
+        <!-- Timeline line -->
+        <div class="absolute left-2 top-0 bottom-0 w-0.5 bg-gradient-to-b from-blue-900 via-yellow-400 to-sky-400"></div>
+
+        <div class="space-y-6">
+
+          <div class="relative timeline-item">
+            <div class="bg-white rounded-2xl shadow-sm border border-gray-100 p-5">
+              <div class="flex items-center gap-3 mb-2">
+                <span class="text-xs font-bold bg-blue-900 text-white px-3 py-1 rounded-full">Dec 2023</span>
+                <span class="badge-new">Major</span>
+              </div>
+              <h4 class="font-bold text-gray-800">Migration Strategy Announced</h4>
+              <p class="text-sm text-gray-600 mt-1">The Australian Government released its Migration Strategy, signalling significant reforms to the student visa system, including the replacement of GTE with the Genuine Student requirement.</p>
+            </div>
+          </div>
+
+          <div class="relative timeline-item">
+            <div class="bg-white rounded-2xl shadow-sm border border-gray-100 p-5">
+              <div class="flex items-center gap-3 mb-2">
+                <span class="text-xs font-bold bg-yellow-500 text-blue-900 px-3 py-1 rounded-full">Mar 2024</span>
+                <span class="badge-new">New Requirement</span>
+              </div>
+              <h4 class="font-bold text-gray-800">Genuine Student (GS) Requirement Introduced</h4>
+              <p class="text-sm text-gray-600 mt-1">The GTE statement was replaced by targeted GS questions (max 150 words each). Applicants must also sign a new Student Visa Declaration. Applies to all applications lodged on or after 23 March 2024.</p>
+            </div>
+          </div>
+
+          <div class="relative timeline-item">
+            <div class="bg-white rounded-2xl shadow-sm border border-gray-100 p-5">
+              <div class="flex items-center gap-3 mb-2">
+                <span class="text-xs font-bold bg-purple-600 text-white px-3 py-1 rounded-full">Early 2024</span>
+                <span class="badge-update">Updated</span>
+              </div>
+              <h4 class="font-bold text-gray-800">English Language Requirements Raised</h4>
+              <p class="text-sm text-gray-600 mt-1">Minimum IELTS for standard Student visa applications raised from 5.5 to 6.0. ELICOS pathway students can qualify with lower scores (5.0–5.5). Temporary Graduate visa minimum raised to 6.5.</p>
+            </div>
+          </div>
+
+          <div class="relative timeline-item">
+            <div class="bg-white rounded-2xl shadow-sm border border-gray-100 p-5">
+              <div class="flex items-center gap-3 mb-2">
+                <span class="text-xs font-bold bg-red-600 text-white px-3 py-1 rounded-full">Jul 2024</span>
+                <span class="badge-update">Fee Increase</span>
+              </div>
+              <h4 class="font-bold text-gray-800">Visa Application Fee Increased to AUD $1,600</h4>
+              <p class="text-sm text-gray-600 mt-1">The visa application charge rose from AUD $710 to AUD $1,600 — a more than 125% increase. This was part of broader government measures to manage international student numbers.</p>
+            </div>
+          </div>
+
+          <div class="relative timeline-item">
+            <div class="bg-white rounded-2xl shadow-sm border border-gray-100 p-5">
+              <div class="flex items-center gap-3 mb-2">
+                <span class="text-xs font-bold bg-red-600 text-white px-3 py-1 rounded-full">Jul 2025</span>
+                <span class="badge-update">Fee Increase</span>
+              </div>
+              <h4 class="font-bold text-gray-800">Visa Application Fee Increased to AUD $2,000</h4>
+              <p class="text-sm text-gray-600 mt-1">A further increase from $1,600 to $2,000 took effect from 1 July 2025. The fee is non-refundable and applies to the main applicant. Concessions apply for eligible Pacific Island and Timor-Leste citizens.</p>
+            </div>
+          </div>
+
+          <div class="relative timeline-item">
+            <div class="bg-white rounded-2xl shadow-sm border border-gray-100 p-5">
+              <div class="flex items-center gap-3 mb-2">
+                <span class="text-xs font-bold bg-orange-500 text-white px-3 py-1 rounded-full">2025 (Proposed)</span>
+                <span class="badge-new">Proposed</span>
+              </div>
+              <h4 class="font-bold text-gray-800">National Enrolment Cap (Blocked in Senate)</h4>
+              <p class="text-sm text-gray-600 mt-1">The government proposed a cap of 270,000 new international student enrolments for 2025, later raised to 295,000 for 2025/26. However, the legislative cap was blocked in the Senate and will not proceed until the next parliamentary session.</p>
+            </div>
+          </div>
+
+          <div class="relative timeline-item">
+            <div class="bg-white rounded-2xl shadow-sm border border-gray-100 p-5">
+              <div class="flex items-center gap-3 mb-2">
+                <span class="text-xs font-bold bg-sky-500 text-white px-3 py-1 rounded-full">Jul 2026 (Proposed)</span>
+                <span class="badge-new">Proposed</span>
+              </div>
+              <h4 class="font-bold text-gray-800">Work Hours Increase to 60 hrs/Fortnight (Proposed)</h4>
+              <p class="text-sm text-gray-600 mt-1">A proposal to increase the work limit for Student visa holders from 48 to 60 hours per fortnight from 1 July 2026 is under consideration. This has not been confirmed as of mid-2026. Monitor DHA announcements for updates.</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== SECTION: RESOURCES ===== -->
+    <section id="resources">
+      <div class="section-divider mb-6"></div>
+      <h2 class="text-3xl font-bold text-blue-900 mb-2">Useful Links &amp; Official Resources</h2>
+      <p class="text-gray-500 mb-8 text-lg">Always verify information with official government sources before lodging your application.</p>
+
+      <div class="grid md:grid-cols-3 gap-5">
+
+        <a href="https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500" target="_blank" class="bg-white rounded-2xl shadow-md p-5 border border-gray-100 card-hover flex items-start gap-4 hover:border-blue-300 transition">
+          <span class="text-3xl">🏛</span>
+          <div>
+            <div class="font-bold text-blue-900">DHA — Student Visa (Subclass 500)</div>
+            <div class="text-xs text-gray-500 mt-1">Official visa listing, eligibility, and application guide</div>
+            <div class="text-xs text-blue-600 mt-2">immi.homeaffairs.gov.au</div>
+          </div>
+        </a>
+
+        <a href="https://www.studyaustralia.gov.au/en/plan-your-move/your-guide-to-visas/student-visa-subclass-500" target="_blank" class="bg-white rounded-2xl shadow-md p-5 border border-gray-100 card-hover flex items-start gap-4 hover:border-blue-300 transition">
+          <span class="text-3xl">🇦🇺</span>
+          <div>
+            <div class="font-bold text-blue-900">Study Australia — Visa Guide</div>
+            <div class="text-xs text-gray-500 mt-1">Official government study portal with visa and living info</div>
+            <div class="text-xs text-blue-600 mt-2">studyaustralia.gov.au</div>
+          </div>
+        </a>
+
+        <a href="https://www.studyperth.com.au/" target="_blank" class="bg-white rounded-2xl shadow-md p-5 border border-gray-100 card-hover flex items-start gap-4 hover:border-blue-300 transition">
+          <span class="text-3xl">🌆</span>
+          <div>
+            <div class="font-bold text-blue-900">StudyPerth</div>
+            <div class="text-xs text-gray-500 mt-1">WA's official international student portal — study, work, live</div>
+            <div class="text-xs text-blue-600 mt-2">studyperth.com.au</div>
+          </div>
+        </a>
+
+        <a href="https://www.tafeinternational.wa.edu.au/" target="_blank" class="bg-white rounded-2xl shadow-md p-5 border border-gray-100 card-hover flex items-start gap-4 hover:border-blue-300 transition">
+          <span class="text-3xl">🔧</span>
+          <div>
+            <div class="font-bold text-blue-900">TAFE International WA</div>
+            <div class="text-xs text-gray-500 mt-1">100+ VET courses; regional bursaries available</div>
+            <div class="text-xs text-blue-600 mt-2">tafeinternational.wa.edu.au</div>
+          </div>
+        </a>
+
+        <a href="https://immi.homeaffairs.gov.au/visas/already-have-a-visa/check-visa-details-and-conditions/see-your-visa-conditions?product=500" target="_blank" class="bg-white rounded-2xl shadow-md p-5 border border-gray-100 card-hover flex items-start gap-4 hover:border-blue-300 transition">
+          <span class="text-3xl">✅</span>
+          <div>
+            <div class="font-bold text-blue-900">VEVO — Check Visa Conditions</div>
+            <div class="text-xs text-gray-500 mt-1">Visa Entitlement Verification Online — check your conditions</div>
+            <div class="text-xs text-blue-600 mt-2">immi.homeaffairs.gov.au</div>
+          </div>
+        </a>
+
+        <a href="https://cricos.education.gov.au/" target="_blank" class="bg-white rounded-2xl shadow-md p-5 border border-gray-100 card-hover flex items-start gap-4 hover:border-blue-300 transition">
+          <span class="text-3xl">📋</span>
+          <div>
+            <div class="font-bold text-blue-900">CRICOS Register</div>
+            <div class="text-xs text-gray-500 mt-1">Find all registered education providers and courses</div>
+            <div class="text-xs text-blue-600 mt-2">cricos.education.gov.au</div>
+          </div>
+        </a>
+
+        <a href="https://oshcaustralia.com.au/" target="_blank" class="bg-white rounded-2xl shadow-md p-5 border border-gray-100 card-hover flex items-start gap-4 hover:border-blue-300 transition">
+          <span class="text-3xl">🏥</span>
+          <div>
+            <div class="font-bold text-blue-900">OSHC Australia — Compare Plans</div>
+            <div class="text-xs text-gray-500 mt-1">Compare OSHC providers and get 2026 prices</div>
+            <div class="text-xs text-blue-600 mt-2">oshcaustralia.com.au</div>
+          </div>
+        </a>
+
+        <a href="https://www.schoolsinternational.wa.gov.au/visa-and-eligibility-requirements" target="_blank" class="bg-white rounded-2xl shadow-md p-5 border border-gray-100 card-hover flex items-start gap-4 hover:border-blue-300 transition">
+          <span class="text-3xl">🏫</span>
+          <div>
+            <div class="font-bold text-blue-900">WA Schools International</div>
+            <div class="text-xs text-gray-500 mt-1">Visa and eligibility for WA government schools</div>
+            <div class="text-xs text-blue-600 mt-2">schoolsinternational.wa.gov.au</div>
+          </div>
+        </a>
+
+        <a href="https://www.education.gov.au/international-education-data-and-research/international-student-numbers-country-state-and-territory" target="_blank" class="bg-white rounded-2xl shadow-md p-5 border border-gray-100 card-hover flex items-start gap-4 hover:border-blue-300 transition">
+          <span class="text-3xl">📊</span>
+          <div>
+            <div class="font-bold text-blue-900">Dept. of Education — Student Data</div>
+            <div class="text-xs text-gray-500 mt-1">International student numbers by state and nationality</div>
+            <div class="text-xs text-blue-600 mt-2">education.gov.au</div>
+          </div>
+        </a>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="bg-blue-900 text-white mt-20 py-10 px-4">
+    <div class="max-w-7xl mx-auto">
+      <div class="grid md:grid-cols-3 gap-8">
+        <div>
+          <div class="flex items-center gap-2 mb-3">
+            <span class="text-2xl">🎓</span>
+            <span class="font-bold text-lg">Visa 500 WA Guide</span>
+          </div>
+          <p class="text-blue-200 text-sm leading-relaxed">
+            A comprehensive, research-based guide to the Australian Student Visa (Subclass 500) for prospective students in Western Australia.
+          </p>
+        </div>
+        <div>
+          <h4 class="font-bold mb-3 text-yellow-300">Disclaimer</h4>
+          <p class="text-blue-200 text-xs leading-relaxed">
+            This guide is for informational purposes only and is based on publicly available official sources. Visa regulations change frequently. Always verify current requirements on the <a href="https://immi.homeaffairs.gov.au" class="underline hover:text-yellow-300" target="_blank">Department of Home Affairs website</a> before lodging an application.
+          </p>
+        </div>
+        <div>
+          <h4 class="font-bold mb-3 text-yellow-300">Sources</h4>
+          <ul class="text-blue-200 text-xs space-y-1">
+            <li>• Department of Home Affairs (DHA)</li>
+            <li>• Study Australia (studyaustralia.gov.au)</li>
+            <li>• StudyPerth (studyperth.com.au)</li>
+            <li>• Curtin University (curtin.edu.au)</li>
+            <li>• Department of Education (education.gov.au)</li>
+            <li>• WA Schools International</li>
+          </ul>
+        </div>
+      </div>
+      <div class="border-t border-blue-700 mt-8 pt-6 text-center text-blue-300 text-xs">
+        Last updated: July 2025 · Compiled by Manus AI · Data sourced from official Australian Government publications
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===== JAVASCRIPT ===== -->
+  <script>
+    // ===== ACCORDION =====
+    function toggleAccordion(btn) {
+      const content = btn.nextElementSibling;
+      const icon = btn.querySelector('.accordion-icon');
+      const isOpen = content.classList.contains('open');
+      // Close all
+      document.querySelectorAll('.accordion-content').forEach(c => c.classList.remove('open'));
+      document.querySelectorAll('.accordion-icon').forEach(i => i.classList.remove('open'));
+      // Toggle clicked
+      if (!isOpen) {
+        content.classList.add('open');
+        icon.classList.add('open');
+      }
+    }
+
+    // ===== CHART DEFAULTS =====
+    Chart.defaults.font.family = 'Inter, sans-serif';
+    Chart.defaults.font.size = 12;
+    Chart.defaults.color = '#6B7280';
+
+    const waBlue = '#003087';
+    const waGold = '#F5A623';
+    const waSky = '#0EA5E9';
+    const waGreen = '#10B981';
+    const waRed = '#EF4444';
+    const waPurple = '#8B5CF6';
+
+    // ===== COST BREAKDOWN CHART =====
+    new Chart(document.getElementById('costChart'), {
+      type: 'doughnut',
+      data: {
+        labels: ['Tuition (UG avg)', 'Living Expenses', 'OSHC', 'Visa Fee', 'Textbooks & Misc'],
+        datasets: [{
+          data: [28000, 26000, 700, 2000, 1500],
+          backgroundColor: [waBlue, waSky, waGreen, waGold, waPurple],
+          borderWidth: 2,
+          borderColor: '#fff'
+        }]
+      },
+      options: {
+        responsive: true,
+        plugins: {
+          legend: { position: 'bottom', labels: { padding: 12, font: { size: 11 } } },
+          tooltip: {
+            callbacks: {
+              label: ctx => ` AUD $${ctx.parsed.toLocaleString()} / year`
+            }
+          }
+        }
+      }
+    });
+
+    // ===== FEE HISTORY CHART =====
+    new Chart(document.getElementById('feeChart'), {
+      type: 'bar',
+      data: {
+        labels: ['Pre-2022', '2022', '2023', 'Jul 2024', 'Jul 2025', 'Jul 2026*'],
+        datasets: [{
+          label: 'Visa Application Fee (AUD)',
+          data: [620, 650, 710, 1600, 2000, 2500],
+          backgroundColor: [
+            '#CBD5E1', '#94A3B8', '#64748B', waGold, waBlue, '#93C5FD'
+          ],
+          borderRadius: 6,
+          borderSkipped: false
+        }]
+      },
+      options: {
+        responsive: true,
+        plugins: {
+          legend: { display: false },
+          tooltip: {
+            callbacks: {
+              label: ctx => ` AUD $${ctx.parsed.y.toLocaleString()}`
+            }
+          }
+        },
+        scales: {
+          y: {
+            beginAtZero: true,
+            ticks: {
+              callback: v => '$' + v.toLocaleString()
+            },
+            grid: { color: '#F1F5F9' }
+          },
+          x: { grid: { display: false } }
+        }
+      }
+    });
+
+    // ===== PROCESSING TIME CHART =====
+    new Chart(document.getElementById('processingChart'), {
+      type: 'bar',
+      data: {
+        labels: ['50% processed\n(days)', '90% processed\n(days)', 'Average reported\n(days)'],
+        datasets: [{
+          label: 'Days',
+          data: [41, 90, 61],
+          backgroundColor: [waGreen, waGold, waBlue],
+          borderRadius: 8,
+          borderSkipped: false
+        }]
+      },
+      options: {
+        indexAxis: 'y',
+        responsive: true,
+        plugins: {
+          legend: { display: false },
+          tooltip: {
+            callbacks: {
+              label: ctx => ` ${ctx.parsed.x} days`
+            }
+          }
+        },
+        scales: {
+          x: {
+            beginAtZero: true,
+            ticks: { callback: v => v + ' days' },
+            grid: { color: '#F1F5F9' }
+          },
+          y: { grid: { display: false } }
+        }
+      }
+    });
+
+    // ===== INSTITUTIONS CHART =====
+    new Chart(document.getElementById('institutionsChart'), {
+      type: 'bar',
+      data: {
+        labels: ['Curtin University', 'ECU', 'UWA', 'Murdoch University'],
+        datasets: [{
+          label: 'International Students (approx. 2024)',
+          data: [18066, 7000, 8500, 6000],
+          backgroundColor: [waBlue, waSky, waGold, waGreen],
+          borderRadius: 6,
+          borderSkipped: false
+        }]
+      },
+      options: {
+        responsive: true,
+        plugins: {
+          legend: { display: false },
+          tooltip: {
+            callbacks: {
+              label: ctx => ` ~${ctx.parsed.y.toLocaleString()} students`
+            }
+          }
+        },
+        scales: {
+          y: {
+            beginAtZero: true,
+            ticks: { callback: v => v.toLocaleString() },
+            grid: { color: '#F1F5F9' }
+          },
+          x: { grid: { display: false } }
+        }
+      }
+    });
+
+    // ===== LIVING COSTS CHART =====
+    new Chart(document.getElementById('livingCostsChart'), {
+      type: 'doughnut',
+      data: {
+        labels: ['Rent (shared)', 'Food & Groceries', 'Transport', 'Entertainment', 'Utilities & Phone', 'Misc'],
+        datasets: [{
+          data: [225, 120, 50, 50, 35, 20],
+          backgroundColor: [waBlue, waGold, waSky, waGreen, waPurple, '#F87171'],
+          borderWidth: 2,
+          borderColor: '#fff'
+        }]
+      },
+      options: {
+        responsive: true,
+        plugins: {
+          legend: { position: 'bottom', labels: { padding: 10, font: { size: 10 } } },
+          tooltip: {
+            callbacks: {
+              label: ctx => ` AUD $${ctx.parsed}/week`
+            }
+          }
+        }
+      }
+    });
+
+    // ===== CURTIN TREND CHART =====
+    new Chart(document.getElementById('curtinTrendChart'), {
+      type: 'line',
+      data: {
+        labels: ['2020', '2021', '2022', '2023', '2024'],
+        datasets: [{
+          label: 'International Students Onshore',
+          data: [6637, 4308, 5377, 8665, 9967],
+          borderColor: waBlue,
+          backgroundColor: 'rgba(0,48,135,0.08)',
+          fill: true,
+          tension: 0.4,
+          pointBackgroundColor: waGold,
+          pointRadius: 5,
+          pointHoverRadius: 7
+        }]
+      },
+      options: {
+        responsive: true,
+        plugins: {
+          legend: { display: false },
+          tooltip: {
+            callbacks: {
+              label: ctx => ` ${ctx.parsed.y.toLocaleString()} students`
+            }
+          }
+        },
+        scales: {
+          y: {
+            beginAtZero: false,
+            ticks: { callback: v => v.toLocaleString() },
+            grid: { color: '#F1F5F9' }
+          },
+          x: { grid: { display: false } }
+        }
+      }
+    });
+
+    // ===== NATIONALITIES CHART =====
+    new Chart(document.getElementById('nationalitiesChart'), {
+      type: 'bar',
+      data: {
+        labels: ['China', 'India', 'Nepal', 'Bhutan', 'Malaysia', 'Hong Kong', 'Bangladesh', 'Sri Lanka', 'Vietnam', 'Singapore'],
+        datasets: [{
+          label: 'Students (2024)',
+          data: [1668, 1334, 895, 754, 542, 454, 439, 394, 385, 372],
+          backgroundColor: [
+            waBlue, waGold, waSky, waGreen, waPurple,
+            '#F87171', '#FB923C', '#FBBF24', '#34D399', '#60A5FA'
+          ],
+          borderRadius: 4,
+          borderSkipped: false
+        }]
+      },
+      options: {
+        indexAxis: 'y',
+        responsive: true,
+        plugins: {
+          legend: { display: false },
+          tooltip: {
+            callbacks: {
+              label: ctx => ` ${ctx.parsed.x.toLocaleString()} students`
+            }
+          }
+        },
+        scales: {
+          x: {
+            beginAtZero: true,
+            ticks: { callback: v => v.toLocaleString() },
+            grid: { color: '#F1F5F9' }
+          },
+          y: { grid: { display: false } }
+        }
+      }
+    });
+
+  </script>
+
+</body>
+</html>
